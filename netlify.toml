@@ -1,0 +1,27 @@
+# Proxy a Supabase: el navegador solo habla con este dominio (sin Cloudflare en el camino).
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/rest/v1/*"
+  to = "https://TU_PROYECTO_SUPABASE.supabase.co/rest/v1/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/auth/v1/*"
+  to = "https://TU_PROYECTO_SUPABASE.supabase.co/auth/v1/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/storage/v1/*"
+  to = "https://TU_PROYECTO_SUPABASE.supabase.co/storage/v1/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/functions/v1/*"
+  to = "https://TU_PROYECTO_SUPABASE.supabase.co/functions/v1/:splat"
+  status = 200
+  force = true

@@ -1,0 +1,14 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/rest/v1/:path*", "destination": "https://TU_PROYECTO_SUPABASE.supabase.co/rest/v1/:path*" },
+    { "source": "/auth/v1/:path*", "destination": "https://TU_PROYECTO_SUPABASE.supabase.co/auth/v1/:path*" },
+    { "source": "/storage/v1/:path*", "destination": "https://TU_PROYECTO_SUPABASE.supabase.co/storage/v1/:path*" },
+    { "source": "/functions/v1/:path*", "destination": "https://TU_PROYECTO_SUPABASE.supabase.co/functions/v1/:path*" }
+  ],
+  "headers": [
+    { "source": "/(.*)\\.(webp|woff2)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(.*)\\.(png|svg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
+    { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+  ]
+}
